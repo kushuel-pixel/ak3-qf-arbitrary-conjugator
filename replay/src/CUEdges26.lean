@@ -1,0 +1,65 @@
+import CUData
+import AnnularPinnedGraph
+import Batteries.Tactic.OpenPrivate
+namespace AK3.KernelTrial.BatchCU
+open AK3.SSeven.QfLongCurvatureWalks
+open AK3.SSeven.QfLongAnnularCertificate
+open private graphWeight from AnnularPinnedGraph
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+private theorem weight_formula (a b : Fin 210) :
+    (graph false true).weight a b =
+      graphWeight false (corner false true a) (corner false true b) := by
+  simp [Graph.weight, graph]
+
+theorem original_row_130 (b : Fin 210) :
+    (graph false true).weight 130 b ≤ (clipped candidate transpose edgeCap).weight 130 b := by
+  rw [weight_formula, clipped_weight]
+  have checked : ∀ c : Fin 210,
+      graphWeight false (corner false true 130) (corner false true c) ≤
+        clippedWeight candidate transpose edgeCap 130 c := by
+    decide +kernel
+  exact checked b
+#print axioms original_row_130
+
+theorem original_row_131 (b : Fin 210) :
+    (graph false true).weight 131 b ≤ (clipped candidate transpose edgeCap).weight 131 b := by
+  rw [weight_formula, clipped_weight]
+  have checked : ∀ c : Fin 210,
+      graphWeight false (corner false true 131) (corner false true c) ≤
+        clippedWeight candidate transpose edgeCap 131 c := by
+    decide +kernel
+  exact checked b
+#print axioms original_row_131
+
+theorem original_row_132 (b : Fin 210) :
+    (graph false true).weight 132 b ≤ (clipped candidate transpose edgeCap).weight 132 b := by
+  rw [weight_formula, clipped_weight]
+  have checked : ∀ c : Fin 210,
+      graphWeight false (corner false true 132) (corner false true c) ≤
+        clippedWeight candidate transpose edgeCap 132 c := by
+    decide +kernel
+  exact checked b
+#print axioms original_row_132
+
+theorem original_row_133 (b : Fin 210) :
+    (graph false true).weight 133 b ≤ (clipped candidate transpose edgeCap).weight 133 b := by
+  rw [weight_formula, clipped_weight]
+  have checked : ∀ c : Fin 210,
+      graphWeight false (corner false true 133) (corner false true c) ≤
+        clippedWeight candidate transpose edgeCap 133 c := by
+    decide +kernel
+  exact checked b
+#print axioms original_row_133
+
+theorem original_row_134 (b : Fin 210) :
+    (graph false true).weight 134 b ≤ (clipped candidate transpose edgeCap).weight 134 b := by
+  rw [weight_formula, clipped_weight]
+  have checked : ∀ c : Fin 210,
+      graphWeight false (corner false true 134) (corner false true c) ≤
+        clippedWeight candidate transpose edgeCap 134 c := by
+    decide +kernel
+  exact checked b
+#print axioms original_row_134
+
+end AK3.KernelTrial.BatchCU

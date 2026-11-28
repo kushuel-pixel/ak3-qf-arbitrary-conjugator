@@ -1,0 +1,11 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PASS: 2506/2506 source, object and log SHA-256 readbacks; topological import order checked
+Build plan SHA-256: 759fc445e9a63f8f305e3c20fbcf9e7555c7758b0f5befa110e5faba7ceab730
+Dependency manifest SHA-256: cbcf1e85edf0baaadf83bb2548bc6372190245bfc64ebf49d3c77988ce09383c
+Full run log SHA-256: 39c66ecb922c6e7241937df999af2469bc75a7faabcee0f87a248fbae14577e9
+Final audit SHA-256: 01fa6172fc5e22287ab1c0626f6f8630f6f300bfd0961882d6ce8baecb2367dc
+'AK3.SSeven.QfLongAnnularReduction.arbitrary_commutator_ne_one_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+External dependencies: pinned precompiled caches (not rebuilt from source)
+PASS_CLEAN_FINAL_READBACK
